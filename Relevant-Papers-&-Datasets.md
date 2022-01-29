@@ -25,5 +25,8 @@ The abstracts are cut up to 200 tokens.
 ## Relevant Papers Without Implementations
 
 ## Relevant Datasets
-
+We have found several datasets in English which are relative to our problem (and similar to Ukrainian data). All datasets contain data from Twitter.
  
+| Name | Link | Domain | Size | Format | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Global Political tweets | https://www.kaggle.com/kaushiksuresh147/political-tweets | Politics | 144862 rows | .csv, [columns](https://www.kaggle.com/kaushiksuresh147/political-tweets/code) | The most recent sample from the dataset is from 2022, the data was collected with #politics hashtag. |
